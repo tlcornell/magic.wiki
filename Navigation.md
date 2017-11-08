@@ -1,3 +1,7 @@
+# Description
+
+The navigation module is mainly concerned with agent movement and location.
+
 # Registers
 
 `sys.velocity.dx` (r/w) Set or get the X-axis component of the current velocity vector.
@@ -20,4 +24,9 @@ The first argument is the *radius* (the desired speed) and the second is the *az
 # Energy Cost
 
 The energy cost for changing direction is just the sum of the change in the X component and the change in the Y component.
+
+# Interrupts
+
+There are no interrupts associated with the Navigation module.
+
 
