@@ -12,3 +12,12 @@ The first argument is the *radius* (the desired speed) and the second is the *az
 `sys.heading.r` (r/w) Set or get the current speed, that is, the magnitude of the current velocity vector.
 
 `sys.heading.th` (r/w) Set or get the current angle of the velocity vector. Remember that all angles are expressed in degrees.
+
+`sys.x` (r) The X coordinate of the current location of this agent.
+
+`sys.y` (r) The Y coordinate of the current location of this agent.
+
+# Energy Cost
+
+The energy cost for changing direction is just the sum of the change in the X component and the change in the Y component.
+
