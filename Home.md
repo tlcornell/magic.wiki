@@ -1,3 +1,4 @@
 Welcome to the MAGIC wiki!
 
-[Documentation](Documentation)
+* [Tutorial](Tutorial)
+* [Documentation](Documentation)
